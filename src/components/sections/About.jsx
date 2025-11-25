@@ -8,37 +8,29 @@ export default function About({ data }) {
     return (
         <section id="about" className="py-24 bg-white text-gray-900 overflow-hidden">
             <div className="container mx-auto px-6">
-                <div className="flex flex-col lg:flex-row gap-16">
+                <div className="flex flex-col lg:flex-row gap-16 items-stretch"> 
 
                     {/* Left Column */}
                     <div className="w-full lg:w-1/2 flex flex-col">
-                        {/* Header */}
                         <motion.div
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
-                            className="mb-8"
+                            className="mb-6"
                         >
-                            <div className="flex items-center gap-2 mb-4">
+                            <div className="flex items-center gap-2">
                                 <span className="text-xs font-bold tracking-[0.2em] text-primary uppercase">Our Story</span>
                                 <div className="h-[1px] w-8 bg-primary"></div>
                                 <ArrowRight className="w-4 h-4 text-primary rotate-45" />
                             </div>
-
-                            <div className="relative pl-6 border-l-4 border-primary">
-                                <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-gray-900">
-                                    Your Vision Our Expertise Your Success <span className="text-gray-400">Get Noticed</span> <span className="text-primary">Generate Leads</span> <span className="text-gray-900">Dominate.</span>
-                                </h2>
-                            </div>
                         </motion.div>
 
-                        {/* Large Image */}
                         <motion.div
                             initial={{ opacity: 0, scale: 0.95 }}
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.2 }}
-                            className="mt-auto rounded-3xl overflow-hidden relative h-[500px] shadow-xl"
+                            className="rounded-3xl overflow-hidden relative flex-1 h-full min-h-[400px] shadow-xl"
                         >
                             <img
                                 src={data.image}
@@ -73,20 +65,27 @@ export default function About({ data }) {
                             ))}
                         </div>
 
-                        {/* Text Content */}
+                        {/* Text Content - Updated with Paragraphs */}
                         <motion.div
                             initial={{ opacity: 0, y: 20 }}
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.5 }}
+                            className="space-y-6" // Adds spacing between the paragraphs
                         >
                             <p className="text-gray-600 text-lg leading-relaxed">
-                                {data.text}
+                                Vishanjit Avionics Private Limited is a forward-thinking aerospace and avionics company specializing in the development of high-performance electronic systems for space and advanced applications. We design and deliver reliable, mission-critical solutions for CubeSats and small satellites, supporting the growing demands of the new-age space economy.
+                            </p>
+                            <p className="text-gray-600 text-lg leading-relaxed">
+                                Our expertise spans across satellite and drone subsystems, including Electrical Power Systems (EPS), onboard computers, communication modules, and FPGA-based embedded systems. With a strong focus on innovation, precision engineering, and quality, we provide scalable solutions that meet the stringent requirements of space missions and high-reliability environments.
+                            </p>
+                            <p className="text-gray-600 text-lg leading-relaxed">
+                                At Vishanjit Avionics, we combine technical excellence with practical engineering to transform complex concepts into robust, flight-ready systems. Our mission is to empower space innovators, research institutions, and emerging satellite ventures with dependable, cost-effective, and customized avionics solutions that accelerate their journey from idea to orbit.
                             </p>
                         </motion.div>
 
                         {/* Stats Grid */}
-                        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-gray-200 pt-8">
+                        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-gray-200 pt-8 mt-auto">
                             {data.stats?.map((stat, index) => (
                                 <motion.div
                                     key={index}
@@ -100,30 +99,6 @@ export default function About({ data }) {
                                 </motion.div>
                             ))}
                         </div>
-
-                        {/* CTA / Avatars */}
-                        {/* <motion.div
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: 0.8 }}
-                            className="flex items-center gap-6 mt-auto"
-                        >
-                            <div className="flex -space-x-4">
-                                {[1, 2, 3].map((i) => (
-                                    <div key={i} className="w-12 h-12 rounded-full border-2 border-white overflow-hidden bg-gray-100 shadow-sm">
-                                        <img src={`https://i.pravatar.cc/150?img=${i + 10}`} alt="User" className="w-full h-full object-cover" />
-                                    </div>
-                                ))}
-                            </div>
-
-                            <button className="flex items-center gap-4 group text-gray-900 hover:text-primary transition-colors">
-                                <div className="w-12 h-12 rounded-full border border-gray-200 flex items-center justify-center group-hover:bg-primary group-hover:border-primary group-hover:text-white transition-all duration-300 shadow-sm">
-                                    <Play className="w-4 h-4 fill-current" />
-                                </div>
-                                <span className="text-sm font-bold tracking-wider uppercase">Watch Intro</span>
-                            </button>
-                        </motion.div> */}
                     </div>
                 </div>
             </div>
