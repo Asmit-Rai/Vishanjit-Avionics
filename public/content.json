@@ -1,0 +1,192 @@
+{
+  "site": {
+    "title": "Vishanjit Avionics",
+    "nav": [
+      {
+        "label": "Home",
+        "href": "#hero"
+      },
+      {
+        "label": "About",
+        "href": "#about"
+      },
+      {
+        "label": "Why Us",
+        "href": "#why-us"
+      },
+      {
+        "label": "Services",
+        "href": "#services"
+      },
+      {
+        "label": "Clients",
+        "href": "#clients"
+      },
+      {
+        "label": "Contact",
+        "href": "#contact"
+      }
+    ]
+  },
+  "hero": {
+    "backgroundImage": "https://images.unsplash.com/photo-1520034475321-cbe63696469a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Vishanjit Avionics",
+    "subtitle": "Forward-thinking aerospace and avionics company specializing in high-performance electronic systems for space and advanced applications.",
+    "ctaText": "Contact Us",
+    "ctaLink": "#contact"
+  },
+  "about": {
+    "title": "About Vishanjit Avionics",
+    "text": "Vishanjit Avionics Private Limited is a forward-thinking aerospace and avionics company specializing in the development of high-performance electronic systems for space and advanced applications. We design and deliver reliable, mission-critical solutions for CubeSats and small satellites, supporting the growing demands of the new-age space economy.\n\nOur expertise spans across satellite & Drone subsystems such as Electrical Power Systems (EPS), onboard computers, communication modules, and FPGA-based embedded systems. With a strong focus on innovation, precision engineering, and quality, we provide scalable solutions that meet the stringent requirements of space missions and high-reliability environments.\n\nAt Vishanjit Avionics, we combine technical excellence with practical engineering to transform complex concepts into robust, flight-ready systems. Our mission is to empower space innovators, research institutions, and emerging satellite ventures with dependable, cost-effective, and customized avionics solutions that accelerate their journey from idea to orbit.",
+    "image": "https://images.unsplash.com/photo-1591833255191-c42cf1b749f0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "secondaryImages": [
+      {
+        "url": "https://images.unsplash.com/photo-1705579611866-8e86b797390b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "tag": "Innovation"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1642229407671-7ec2ba313386?q=80&w=736&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "tag": "Quality"
+      }
+    ],
+    "stats": []
+  },
+  "whyUs": {
+    "title": "Why Choose Vishanjit Avionics?",
+    "items": [
+      {
+        "title": "Aerospace Focus Engineering",
+        "description": "Specialized in high-performance electronic systems for space."
+      },
+      {
+        "title": "End-to-End Solutions",
+        "description": "From concept to flight-ready systems."
+      },
+      {
+        "title": "Custom-Built, Not Off-the-Shelf",
+        "description": "Tailored engineering services to meet unique mission requirements."
+      },
+      {
+        "title": "Reliability You Can Trust",
+        "description": "Mission-critical solutions for high-reliability environments."
+      },
+      {
+        "title": "Cost-Effective Innovation",
+        "description": "Empowering space innovators with affordable solutions."
+      },
+      {
+        "title": "Agile & Responsive Team",
+        "description": "Quick adaptation to mission needs."
+      },
+      {
+        "title": "Aligned with India’s Space Vision",
+        "description": "Supporting the growing demands of the new-age space economy."
+      }
+    ]
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Comprehensive avionics and engineering solutions for space missions.",
+    "items": [
+      {
+        "id": "s1",
+        "title": "Satellite / Drone Avionics",
+        "desc": "Design and development of reliable avionics subsystems for CubeSats and small satellites, ensuring optimal performance in LEO and harsh space environments. Includes EPS, OBC, TT&C, Comms, and RF Sensors.",
+        "image": "https://images.unsplash.com/photo-1753726065899-f6592b49bdb2?q=80&w=1077&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      {
+        "id": "s2",
+        "title": "Embedded Systems & FPGA",
+        "desc": "High-performance embedded and FPGA-based solutions for real-time processing, control, and mission-critical operations. Includes FPGA Design, Firmware, and High-Speed Data Processing.",
+        "image": "https://images.unsplash.com/photo-1684430598817-0c77ec7babfd?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      {
+        "id": "s3",
+        "title": "Power Management",
+        "desc": "Efficient power solutions optimized for space constraints and long-duration missions. Includes BMS, Solar Power Optimization, PDU, and Power Budget Analysis.",
+        "image": "https://images.unsplash.com/photo-1645639417590-32e8778b2141?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      {
+        "id": "s4",
+        "title": "Testing, Validation & Qualification",
+        "desc": "Comprehensive testing to ensure system reliability and compliance with aerospace standards. Includes Functional Testing, Environmental Support, and Hardware Reliability Analysis.",
+        "image": "https://plus.unsplash.com/premium_photo-1661938291778-2a82f3ef79ae?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      {
+        "id": "s5",
+        "title": "PCB Design & Hardware",
+        "desc": "Precision PCB design for high-frequency and mission-critical applications. Includes High-Speed Layout, RF Design, Signal Integrity, and DFM/DFT.",
+        "image": "https://images.unsplash.com/photo-1631376178637-392efc9e356b?q=80&w=1073&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      },
+      {
+        "id": "s6",
+        "title": "Custom Engineering",
+        "desc": "Tailored engineering services to meet unique mission and client requirements. Includes Concept-to-Prototype, System Architecture, and Mission-Specific Support.",
+        "image": "https://plus.unsplash.com/premium_photo-1680391380231-1fbae53e5858?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      }
+    ]
+  },
+  "clients": {
+    "title": "Partners & Clients",
+    "items": [
+      {
+        "name": "Cloudone",
+        "logo": "https://www.cloud1ai.com/static/media/logo.118dd38b4257154592317c4fc66ccce6.svg"
+      },
+      {
+        "name": "Agasthiya Research Collective",
+        "logo": "https://placehold.co/200x100?text=Agasthiya"
+      },
+      {
+        "name": "IIST-Trivandrum",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/1/1b/Indian_Institute_of_Space_Science_and_Technology_Logo.png"
+      },
+      {
+        "name": "Charon Technologies",
+        "logo": "https://charontech.in/assets/imgs/logo.svg"
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "Testimonials",
+    "items": []
+  },
+  "contactForm": {
+    "title": "Contact Us",
+    "subtitle": "Get in touch for your avionics needs.",
+    "fields": [
+      {
+        "name": "name",
+        "label": "Full Name",
+        "type": "text",
+        "placeholder": "e.g. Amit Patel"
+      },
+      {
+        "name": "email",
+        "label": "Work Email",
+        "type": "email",
+        "placeholder": "amit@company.com"
+      },
+      {
+        "name": "company",
+        "label": "Company Name",
+        "type": "text",
+        "placeholder": "e.g. Tech Solutions Pvt Ltd"
+      },
+      {
+        "name": "message",
+        "label": "Message",
+        "type": "textarea",
+        "placeholder": "Tell us about your requirements..."
+      }
+    ],
+    "submitText": "Send Message",
+    "successMessage": "Thank you! We have received your request and will contact you shortly."
+  },
+  "footer": {
+    "address": "Q-303 Purva Fountain Square, Marathahalli, Bangalore, Karnataka - 560037. CIN: U26515KA2025PTC206944",
+    "email": "ceo@vapl-avionics.com",
+    "phone": "+91 96112 39429",
+    "copyright": "© 2025 Vishanjit Avionics Private Limited. All rights reserved."
+  }
+}
